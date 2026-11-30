@@ -1,4 +1,4 @@
-drive link for actual data: https://drive.google.com/drive/folders/1oe9zbGAvXMhni3p9cunNaUm022AIICrg?usp=drive_link
+drive link for actual data (new): https://drive.google.com/drive/folders/1m9iUubjoKKg69HZP0jBwmzWY0O4z64L0?usp=sharing
 
 processed has .csv for ERA5; raw has subfolders for lst, lulc, dem, era5
 
